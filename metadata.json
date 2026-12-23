@@ -1,0 +1,6 @@
+{
+  "name": "KuroReel",
+  "description": "Modern anime streaming guide and auto-updating catalog featuring live seasonal releases, weekly airing schedules, trailers, and official free watch sources.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
